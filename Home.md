@@ -17,3 +17,7 @@ Solution:
   DirectoryIndex index.php
 
 ~~~~
+
+## Static IP address
+
+After this I gave the Pi a static IP address.
