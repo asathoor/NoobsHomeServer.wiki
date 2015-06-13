@@ -20,4 +20,15 @@ Solution:
 
 ## Static IP address
 
-After this I gave the Pi a static IP address.
+After this I gave the Pi a static IP address:
+
+~~~~
+wlan0     Link encap:Ethernet  HWaddr 28:e3:47:ef:e2:49  
+          inet addr:192.168.xx.xx  Bcast:192.168.0.255  Mask:255.255.255.0
+          inet6 addr: xxxx::xxxx:xxxx:xxxx:xxxx/xx Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:26711 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:17894 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:20734753 (20.7 MB)  TX bytes:2708398 (2.7 MB)
+~~~~
