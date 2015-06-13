@@ -20,7 +20,7 @@ Solution:
 
 ## Static IP address
 
-After this I gave the Pi a static IP address:
+After this I gave the Pi a static IP address, and edited /etc/network/interfaces
 
 ~~~~
 wlan0     Link encap:Ethernet  HWaddr 28:e3:47:ef:e2:49  
