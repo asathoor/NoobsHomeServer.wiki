@@ -23,6 +23,17 @@ Solution:
 After this I gave the Pi a static IP address, and edited /etc/network/interfaces
 
 ~~~~
+iface eth0 inet static
+address 192.168.xx.xx
+netmask 255.255.255.0
+network 192.168.0.0
+broadcast 192.168.0.255
+gateway 192.168.0.1
+~~~~
+
+After a restart of apache, ifconfig looked thus:
+
+~~~~
 wlan0     Link encap:Ethernet  HWaddr 28:e3:47:ef:e2:49  
           inet addr:192.168.xx.xx  Bcast:192.168.0.255  Mask:255.255.255.0
           inet6 addr: xxxx::xxxx:xxxx:xxxx:xxxx/xx Scope:Link
