@@ -6,4 +6,10 @@ Notes from de development process.
 
 Problem: Apache does not use *index.php* as the starting point.
 
-Solution:
+Solution: 
+
+  cd /etc/apache2/mods-available 
+  nano dir.conf
+
+  DirectoryIndex index.php
+
